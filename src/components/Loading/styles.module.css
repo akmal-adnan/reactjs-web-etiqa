@@ -1,0 +1,45 @@
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-xl);
+  gap: var(--spacing-md);
+}
+
+.loadingIcon {
+  color: var(--color-icon-active);
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loadingIcon.small {
+  width: 24px;
+  height: 24px;
+}
+
+.loadingIcon.medium {
+  width: 32px;
+  height: 32px;
+}
+
+.loadingIcon.large {
+  width: 48px;
+  height: 48px;
+}
+
+.loadingText {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+  margin: 0;
+}

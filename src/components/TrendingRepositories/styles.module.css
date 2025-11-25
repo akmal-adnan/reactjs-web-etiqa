@@ -1,0 +1,130 @@
+.repositoryList {
+  background-color: var(--color-background);
+  cursor: pointer;
+}
+
+.repositoryItem {
+  padding: var(--list-item-padding-vertical) var(--list-item-padding-horizontal);
+  border-bottom: var(--divider-height) solid var(--color-divider);
+}
+
+.repositoryItem:first-child {
+  border-top: var(--divider-height) solid var(--color-divider);
+  margin-top: calc(-1 * var(--divider-height));
+}
+
+.repositoryItem__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+  gap: var(--spacing-md);
+}
+
+.repositoryItem__name {
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-title);
+  flex: 1;
+  margin: 0;
+}
+
+.repositoryItem__owner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-sm);
+}
+
+.repositoryItem__description {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-body);
+  margin-bottom: var(--spacing-sm);
+}
+
+.ownerAvatar {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+}
+
+.ownerName {
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.repositoryItem__starCount {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  flex-shrink: 0;
+}
+
+.starIcon {
+  width: 16px;
+  height: 16px;
+  color: var(--color-icon-primary);
+  flex-shrink: 0;
+}
+
+.starText {
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.repositoryItem__footerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.repositoryItem__footer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.errorContainer,
+.emptyContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: var(--spacing-xl);
+}
+
+.errorText,
+.emptyText {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  text-align: center;
+  font-weight: var(--font-weight-medium);
+}
+
+.errorText {
+  color: var(--color-text-primary);
+}
+
+.sentinel {
+  height: 1px;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loadingMoreContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loadingContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}

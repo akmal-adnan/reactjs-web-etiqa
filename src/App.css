@@ -1,0 +1,22 @@
+/* App Styles using Design Tokens */
+
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main Content Area */
+main {
+  padding-top: var(--header-height);
+  padding-bottom: var(--nav-height);
+  overflow-y: auto;
+}

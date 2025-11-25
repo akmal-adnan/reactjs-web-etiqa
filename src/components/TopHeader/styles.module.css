@@ -1,0 +1,52 @@
+.topHeader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  border-bottom: var(--divider-height) solid var(--color-divider);
+  background-color: var(--color-background-secondary);
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--container-padding);
+}
+
+.topHeaderTitle {
+  font-size: var(--font-size-title);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  text-align: center;
+  margin: 0;
+  padding: 0 74px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--spacing-xs);
+  color: var(--color-text-active);
+  position: absolute;
+  left: var(--container-padding);
+}
+
+.backIcon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-text-active);
+}
+
+.backText {
+  font-size: var(--font-size-body);
+  color: var(--color-text-active);
+  font-weight: var(--font-weight-medium);
+}
